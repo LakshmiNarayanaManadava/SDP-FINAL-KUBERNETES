@@ -71,7 +71,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: haswanth04/sdp-backend:latest  # <-- change this
+          image: lakshminarayanamandava/sdp-backend:latest  # <-- change this
           ports:
             - containerPort: 2000
 ---
@@ -110,7 +110,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: haswanth04/sdp-frontend:latest  # <-- change this
+          image: lakshminarayanamandava/sdp-frontend:latest  # <-- change this
           ports:
             - containerPort: 80
 ---
